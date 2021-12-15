@@ -1,0 +1,1 @@
+TODO:  Utility commands access external application' states, events and functions. Code is in ClientApplication class

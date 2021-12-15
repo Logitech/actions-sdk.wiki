@@ -1,0 +1,3 @@
+Register to apply for the Loupedeck Developer Program and enjoy extended benefits, such as joint marketing of your plugin project, if we identify a good fit. Our team reviews applications and reaches out to applicants to discuss potential opportunities. 
+
+Find the registration form for these benefits on the landing page at https://developer.loupedeck.com/ or email developer@loupedeck.com for further inquiries.

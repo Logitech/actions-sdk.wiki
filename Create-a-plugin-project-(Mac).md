@@ -1,0 +1,43 @@
+## Overview
+
+Similar to generation project files for Windows, there is a  command line .NET-based tool that generates the needed project- and solution files for MacOS.  Just like with others portable .NET binaries you need to use 'mono' to launch it.  In the instruction below symbol '~' (Tilda) denotes file path to user's home directory. It can be used interchangeably with /Users/USERNANE where USERNAME is the login name of currently logged on user.  
+
+## Steps
+
+1. Make sure that the Loupedeck software is installed.
+
+1. Stop Loupedeck service from the taskbar
+
+1. Download and unpack Loupedeck Plugin Generator tool for Mac from [Loupedeck site](https://support.loupedeck.com/loupedeck-software-download). In this instruction we assume that you unpacked the tool to ~/Downloads ) 
+
+1. Open the Terminal
+
+1. Make sure Loupedeck is installed in the default folder
+    ```
+    ls /Applications/Loupedeck.app
+    ```
+
+1. Set the current directory to the place where you want to create the plugin project. A root directory for a project will be created with project file structure underneath. In this instruction we will create a ~/sources directory for all your projects. 
+
+    ```
+   mkdir ~/sources
+   cd ~/sources
+    ```
+1. Assuming you have unpacked the LoupedeckPluginTool to ~/Downloads folder
+
+    ```
+   mono ~/Downloads/LoupedeckPluginTool.exe g -name=Demo
+    ```
+   This should create the project files in ~/sources/DemoPlugin directory
+
+1. Open Visual Studio and open a DemoPlugin.sln navigate to ~/sources/DemoPlugin
+
+1. Build the solution to verify that it compiles without errors.
+
+1. Note that Debug build binaries go right to the folder from where Loupedeck loads the 3rd party plugins (~/.local/share/Loupedeck/Plugins)
+
+1. Start the Loupedeck software. Wait until the Loupedeck configuration UI opens.
+
+1. Ensure that the "Demo" application is shown in the applications dropdown list.
+
+![Demo plugin in the application dropdown list](images/DemoPluginInList.png)
