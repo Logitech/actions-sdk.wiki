@@ -1,7 +1,7 @@
 ### Loupedeck Plugin Development Guide
 
 * **[Welcome](Home)**
-    * [License Agreement](License-Agreement)
+    * [Licence Agreement](License-Agreement)
 
 * **Key concepts**
 
