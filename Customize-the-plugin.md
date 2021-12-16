@@ -2,7 +2,7 @@
 
 You can customize several plugin properties by editing the `PluginConfiguration.json` file.
 
-#The contents of the `PluginConfiguration.json` file are described in the Reference section: [PluginConfiguration.json]
+<The contents of the `PluginConfiguration.json` file are described in the Reference section: [PluginConfiguration.json]>
 
 The full source code for this topic is at: [DemoPlugin/Step02](https://github.com/Loupedeck/LoupedeckPluginSdk4/tree/master/DemoPlugin/Step02)
 
