@@ -31,7 +31,7 @@ You can find the `ButtonSwitchesCommand` class here: [ButtonSwitchesCommand.cs](
 1. Inherit the `ButtonSwitchesCommand` class from the `PluginDynamicCommand` class:
 
     ```
-    class ToggleMuteCommand : PluginDynamicCommand
+    class ButtonSwitchesCommand : PluginDynamicCommand
     ```
 
 1. Create an empty, parameterless constructor that calls the parameterless constructor of the base class. You need to define the display name, description, and group name separately for each parameter.
