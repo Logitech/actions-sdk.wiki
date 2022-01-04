@@ -102,11 +102,11 @@ You can find the `ButtonSwitchesCommand` class here: [ButtonSwitchesCommand.cs](
 
 1. Open the Loupedeck configuration UI.
 
-1. Put the Dynamic mode switch on the top right corner of the configuration UI to OFF.
+1. Switch the Dynamic mode to OFF position in the profile dropdown menu in the middle.
 
-1. In the applications dropdown list, select Demo.
+1. From the applications dropdown list, select Demo.
 
-1. On the left pane, under Press Actions, expand the Demo node, then expand the Switches group and ensure that it contains 12 Switch commands.
+1. On the right pane, under Press Actions, expand the Demo node, then expand the Switches group and ensure that it contains 12 Switch commands.
 
 1. Drag and drop more than one Switch command to any touch button.
 
