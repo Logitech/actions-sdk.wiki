@@ -1,9 +1,9 @@
 
 ## Overview
 
-Profile action is a special type of [actions with parameters](Add-a-command-with-a-parameter).
+Profile action is a special type of [actions with parameters](Add-a-command-with-a-parameter), but there are some key differences.
 
-Unlike normal "actions with parameters":
+With profile actions:
 
 * UI does not show all possible parameter values in the actions list;
 * in most cases it is not possible to predict parameter list;
