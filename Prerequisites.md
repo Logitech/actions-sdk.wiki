@@ -7,5 +7,5 @@ To develop a Loupedeck plugin, you need:
 * A Loupedeck CT or Loupedeck Live console for testing the plugin.
 
 **NOTE:**
-* Visual Studio 2017 and JetBrains Rider are possible alternatives for .NET IDE, but their compatibility has not been fully tested.
+* Visual Studio 2022 and JetBrains Rider are possible alternatives for .NET IDE, but their compatibility has not been fully tested.
 * Do not use USB hubs to connect to the Loupedeck consoles. Many unpowered USB hubs and USB hubs located on monitors and keyboards do not work properly with Loupedeck consoles.
