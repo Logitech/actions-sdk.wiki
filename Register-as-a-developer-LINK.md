@@ -1,1 +1,0 @@
-To be able to develop plugins, you need to register as a Loupedeck plugin developer. Go to https://developer.loupedeck.com/
