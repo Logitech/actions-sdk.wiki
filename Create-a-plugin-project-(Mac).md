@@ -8,7 +8,7 @@ Similar to generation project files for Windows, there is a  command line .NET-b
 
 1. Stop Loupedeck service from the taskbar
 
-1. Download and unpack Loupedeck Plugin Generator tool for Mac from [Loupedeck site](https://support.loupedeck.com/loupedeck-software-download). In this instruction we assume that you unpacked the tool to ~/Downloads ) 
+1. Download and unpack Loupedeck Plugin Generator tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction we assume that you unpacked the tool to ~/Downloads ) 
 
 1. Open the Terminal
 
