@@ -42,6 +42,7 @@
     * [Default Application Profiles](Default-Application-Profiles)
     * [Plugin Localization](Plugin-Localization)
     * [Low-level device events](Low-level-device-events)
+    * [Logging] (Enable-logging)
 
 * **[Glossary](Glossary)**
 * **[Copyrights](Copyrights)**
