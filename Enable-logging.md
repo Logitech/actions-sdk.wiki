@@ -17,7 +17,7 @@ Enabling traces and logs are done by creating empty files with specific names, w
 Note: filename should not include file extension, e.g. enabletraces.txt will not work.
 
 
-**Enabling logs with Loupedeck Troubleshooter** 
+**Enabling logs with Loupedeck Troubleshooter**  
 Note: this feature is available only on Windows.  
 Right-click on Loupedeck icon in Windows tray and then select "Troubleshooter" menu item.
 Or, run this application: `C:\Program Files (x86)\Loupedeck\Loupedeck2\LoupeDiag.exe`.
