@@ -45,7 +45,7 @@ ZIP archive must contain a `LoupedeckPackage.yaml` file with plugin manifest in 
 
 Recommended archive structure:
 ``` 
-/LoupedeckPackage.yaml   -- plugin manifest
+metadata/LoupedeckPackage.yaml   -- plugin manifest
 /bin/win/                -- binaries for Windows version of plugin
 /bin/mac/                -- binaries for Mac version of plugin
 ```
