@@ -22,7 +22,6 @@
     * [Create a plugin project (Mac)](Create-a-plugin-project-(Mac))
     * [Plugin structure](Plugin-structure)
     * [Debug the plugin](Debug-the-plugin)
-    * [Customize the plugin](Customize-the-plugin)
     * [Add a simple command](Add-a-simple-command)
     * [Add a simple adjustment](Add-a-simple-adjustment)
     * [Link the plugin to an application](Link-the-plugin-to-an-application)
