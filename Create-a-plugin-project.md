@@ -53,7 +53,7 @@ The full source code for this topic is at: [DemoPlugin/Step01](https://github.co
     ```
     Build started...
     1>------ Build started: Project: DemoPlugin, Configuration: Debug Any CPU ------
-    1>  DemoPlugin -> C:\Users\user\AppData\Local\Loupedeck\Plugins\DemoPlugin.dll
+    1>  DemoPlugin -> C:\Users\user\AppData\Local\Loupedeck\Plugins\DemoPlugin\DemoPlugin.dll
     ========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
     ```
 
