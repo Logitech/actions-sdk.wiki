@@ -48,7 +48,7 @@ The full source code for this topic is at: [DemoPlugin/Step01](https://github.co
 
 1. Build the solution to verify that it compiles without errors.
 
-1. Note that Debug build binaries go right to the folder from where Loupedeck loads the 3rd party plugins (`%LOCALAPPDATA%\Loupedeck\Plugins`)
+1. Note that Debug build binaries go right to the folder from where Loupedeck loads the 3rd party plugins (`%LOCALAPPDATA%\Loupedeck\Plugins\<PLUGINNAME>`)
 
     ```
     Build started...
