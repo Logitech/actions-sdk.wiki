@@ -82,3 +82,5 @@ If on any attempt to call online service plugin receives "access denied" respons
 
 * These properties are persistently stored between Loupedeck sessions.
 * These properties are set in the `PluginPreferenceAccount.ReportLogin()` method call and cleared in `PluginPreferenceAccount.ReportLogout()` method call.
+
+Here's an example plugin using the login: https://github.com/Igor-Kotv/VlcPlugin
