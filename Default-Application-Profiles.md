@@ -53,4 +53,4 @@ To make different default profiles for Windows and Mac, use the `win` and `mac` 
 The default application profiles are added as an embedded resource in Visual Studio or other IDE. 
 We recommend adding the default profiles under `DefaultProfile` folder, but it's not required.
 
-[More information about embedding a resource](https://docs.microsoft.com/en-us/dotnet/core/extensions/create-resource-files)
+[More information about embedding a resource to a project.](https://docs.microsoft.com/en-us/dotnet/core/extensions/create-resource-files)
