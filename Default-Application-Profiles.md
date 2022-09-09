@@ -1,18 +1,56 @@
-## Overview
+# Overview
+
+Default application profiles should be used only with application plugins.
+
+There are two cases where default application profiles are used:
+* When a user installs the application plugin with the default profile and for the first time 
+* When a user wants to create a new profile for the application
+
+When Loupedeck creates the application profile:
+* First Loupedeck tries to use the default profile from the Loupedeck application plugin
+* If a default application profile is not available, Loupedeck creates an empty profile
+
+If the application plugin is updated and has a new version of the default profile:
+* It's not automatically updated to the existing application profile 
+* The updated default profile acts as a template for new application profiles
+* When the user creates a new application profile after the update, a new default application profile is used
+
+
+# Creating Default profiles
+To create `DefaultProfileXX.lp4` files, create the regular profile in the UI and use export feature to save it as DefaultProfile -file. 
+
+## To export a profile: 
+
+### Create a new application profile in Loupedeck:
+
+From the profile dropdown select the application and click three dots next to it, then click add profile. Add actions from the plugin to the profile and create the layout. 
+
+### Export the profile: 
+
+From the profile dropdown in Loupedeck software, select three dots next to the selected profile and select the profile you want to export and select three dots next to it to select Export profile. 
+
+Note: We recommend not to edit zip profile folders manually, as personal information, such as your account name, may remain visible.
+
+# Naming 
 
 Default application profiles are stored in the native plugin binaries as embedded resources with the following file names:
 
+In most cases, we recommend using the default profile that extends to all devices, which is:
+* `DefaultProfile20.lp4`
+
+If customization is wanted per device, you can use the following names:
 * `DefaultProfile20.lp4` - for Loupedeck CT
 * `DefaultProfile30.lp4` - for Loupedeck Live
+* `DefaultProfile40.lp4` - for Razer Stream Controller
+* `DefaultProfile50.lp4` - for Loupedeck Live S
 
-To make different default profiles for Windows and Mac, use the `win` and `mac` postfixes:
-
+To make different default profiles for Windows and Mac, use the `win` and `mac` postfixes after the profile name. Example:
 * `DefaultProfile20win.lp4` - for Loupedeck CT on Windows
 * `DefaultProfile20mac.lp4` - for Loupedeck CT on Mac
-* `DefaultProfile30win.lp4` - for Loupedeck Live on Windows
-* `DefaultProfile30mac.lp4` - for Loupedeck Live on Mac
 
-### Creating Default profiles
-To create `DefaultProfileXX.lp4` files, create the regular profile in the UI and use export feature to safe it as DefaultProfile
+# Adding default profiles to plugin project:
 
-Note: Never zip profile folders manually, as personal information, such as your account name, may remain visible.
+The default application profiles are added as an embedded resource in Visual Studio or other IDE. 
+We recommend adding the default profiles under `DefaultProfile` folder, but it's not required.
+
+[More information about embedding a resource](https://docs.microsoft.com/en-us/dotnet/core/extensions/create-resource-files)
