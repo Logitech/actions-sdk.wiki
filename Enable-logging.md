@@ -11,8 +11,9 @@ On MacOS, it is `~/.local/share/Loupedeck/Logs`
 **Enabling traces and logs manually**  
 Enabling traces and logs are done by creating empty files with specific names, without the file extension in the Loupedeck data directory (same place where LoupedeckSettings.ini file is located):
 
- - `enabletraces` - enables traces.  
  - `enablelogs` - enables writing traces to log file; enables enableverbose.
+ - `enableverbose` - adds verbose output to traces; multiplies number of traces; not recommended for development environment.
+ - `enabletraces` - enables traces.  
 
 Note: filename should not include file extension, e.g. enabletraces.txt will not work.
 
