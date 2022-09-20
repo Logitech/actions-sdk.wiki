@@ -73,7 +73,7 @@ protected override void RunCommand(String actionParameter)
     this.ActionImageChanged();
 }
 ```
-Note that calling this.ActionImageChanged(null) will redraw all the buttons currently shown on the device.
+Note that calling `this.ActionImageChanged(null)` will redraw all the buttons currently shown on the device.
 
 
 ## Full code
