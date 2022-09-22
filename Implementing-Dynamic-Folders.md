@@ -198,7 +198,7 @@ public override void RunCommand(String actionParameter)
 
 The folder can also be closed programmatically with: `this.Close();`
 
-This might be useful when the dynamic folder is used to switch between several options. But please be consistent with the use. The recommendation is to either close the folder after each command or don't close it at all. 
+This might be useful when the dynamic folder is used to switch between several options. But please be consistent with the use. The recommendation is to either close the folder after each command or don't close it at all and let the user navigate out of it.
 
 ```
 public override void RunCommand(String actionParameter)
