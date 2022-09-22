@@ -58,8 +58,7 @@ public NumpadDynamicFolder()
     this.Navigation = PluginDynamicFolderNavigation.None;
 }
 ```
-![](/images/DynamicFoldersButton1.png)
-![Button with display name](images/DynamicFoldersButton1.png)
+![Button with display name](/images/DynamicFoldersButton1.png)
 
 However, it is possible to change the display name runtime by overriding `GetButtonDisplayName` method:
 
