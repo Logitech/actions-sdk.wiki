@@ -56,7 +56,7 @@ pluginFolderWin: <Folder for Windows binaries, add only if Windows is supported>
 pluginFolderMac: <Folder for Mac binaries, add only if Mac is supported>
 ```
 - **type**: use “plugin4” for plugins.
-- **name**: Unique name for the plugin. Field is limited to Latin small and capital letters, digits, underscore and dash (regex: "[a-zA-Z0-9_-]+"). Note! the name cannot contain "Plugin" in the end.
+- **name**: This is the unique ID for the plugin and cannot be changed after it's published in the marketplace. The field is limited to Latin small and capital letters, digits, underscore, and dash (regex: "[a-zA-Z0-9_-]+"). Note! the name cannot contain "Plugin" in the end.
 - **displayName**: Name that is shown in the Marketplace and in the Loupedeck software.
 - **version**: is major.minor[.build] Every part must be a decimal number. Examples: "1.0", "1.0.0", If you're delivering an updated version of the plugin, please ensure the version number is increased accordingly.
 - **supportPageUrl**: Could be an URL or mailto: -link to a support page or email. For example Github issues could be used here to submit feedback of the plugin.  Examples: https://support.loupedeck.com/f-a-q-support or mailto:foo@bar.com
