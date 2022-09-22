@@ -1,3 +1,0 @@
-Thank you for your interest in the Loupedeck SDK!  
-
-Loupedeck are the creators of custom creative consoles such as Loupedeck +, Loupedeck CT, and Loupedeck Live. Founded in Finland in 2016, Loupedeck is now the leading brand of custom editing consoles within professional and hobbyist workstations. Our vision is to build custom consoles that inspire creativity, and to empower creatives by designing custom consoles that transform the creative process into a more intuitive, tactile, and personal experience. Our Loupedeck SDK is a central part of making that happen, allowing you to create integrations for your software or hardware to our CT and Live consoles, on Windows and Mac OS.  We’re delighted to share this with you!
