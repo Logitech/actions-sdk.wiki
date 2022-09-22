@@ -194,6 +194,25 @@ public override void RunCommand(String actionParameter)
 }
 ```
 
+## Closing the Dynamic Folder
+
+The folder can also be closed programmatically with: `this.Close();`
+
+This might be useful when the dynamic folder is used to switch between several options. But please be consistent with the use. The recommendation is to either close the folder after each command or don't close it at all. 
+
+```
+public override void RunCommand(String actionParameter)
+{
+    # execute the selected command here
+    
+    # close the folder after the command
+    this.Close();
+}
+```
+
+There's no programmatic way to open the folder but the Loupedeck Service controls this.
+
+
 ## Low level events
 
 As alternative to reacting to actions, plugin developer might choose to react to low level commands:
