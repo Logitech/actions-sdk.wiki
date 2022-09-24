@@ -42,12 +42,12 @@ this.OnPluginStatusChanged(PluginStatus.Error,
 
 * Working example:
 ```
- protected override void RunCommand(String actionParameter)
-        {
-            if (actionParameter.TryGetEnumValue<PluginStatus>(out var pluginStatus))
-            {
-                this.Plugin.OnPluginStatusChanged(pluginStatus, $"Plugin status changed to {pluginStatus}", "https://support.loupedeck.com/my-test-plugin-error");
-            }
-        }
+protected override void RunCommand(String actionParameter)
+{
+    if (actionParameter.TryGetEnumValue<PluginStatus>(out var pluginStatus))
+    {
+        this.Plugin.OnPluginStatusChanged(pluginStatus, $"Plugin status changed to {pluginStatus}", "https://support.loupedeck.com/my-test-plugin-error");
+    }
+}
 ```
 
