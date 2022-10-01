@@ -6,9 +6,9 @@ As an example, let's add a simple command to the Demo plugin that mutes and unmu
 
 To toggle between mute and unmute, we send the `VK_VOLUME_MUTE` [virtual-key code](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) using one of the native methods provided by the Loupedeck Plugin API that works on both Windows and Mac OS.
 
-The full source code for this topic is at: [DemoPlugin/Step03](https://github.com/Loupedeck/LoupedeckPluginSdk4/tree/master/DemoPlugin/Step03)
+The full source code for this topic is at: [DemoPlugin/Step03](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step03)
 
-You can find the `ToggleMuteCommand` class here: [ToggleMuteCommand.cs](https://github.com/Loupedeck/LoupedeckPluginSdk4/tree/master/DemoPlugin/Step03/DemoPlugin/ToggleMuteCommand.cs)
+You can find the `ToggleMuteCommand` class here: [ToggleMuteCommand.cs](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step03/DemoPlugin/ToggleMuteCommand.cs)
 
 ## Steps
 
