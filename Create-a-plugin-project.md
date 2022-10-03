@@ -4,7 +4,7 @@ This topic covers the creation of a Visual Studio project for a Loupedeck plugin
 
 This plugin does not have any functionality yet, but is already visible in the Loupedeck configuration UI.
 
-The full source code for this topic is at: [DemoPlugin/Step01](https://github.com/Loupedeck/LoupedeckPluginSdk4/tree/master/DemoPlugin/Step01)
+The full source code for this topic is at: [DemoPlugin/Step01](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step01)
 
 ## Steps
 
