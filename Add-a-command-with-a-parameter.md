@@ -16,9 +16,9 @@ To create a command with a parameter, add to the plugin project a class inherite
 
 As an example, let's add a simple command to the Demo plugin that toggles 12 switches.
 
-The full source code for this topic is at: [DemoPlugin/Step06](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step06)
+The full source code for this topic is at: [DemoPlugin/Step06](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step06)
 
-You can find the `ButtonSwitchesCommand` class here: [ButtonSwitchesCommand.cs](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step06/DemoPlugin/ButtonSwitchesCommand.cs)
+You can find the `ButtonSwitchesCommand` class here: [ButtonSwitchesCommand.cs](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step06/DemoPlugin/ButtonSwitchesCommand.cs)
 
 ## Steps
 
