@@ -8,9 +8,9 @@ As an example, let's use the "DemoApplication" application that comes as a part 
 C:\Program Files (x86)\Loupedeck\Loupedeck2\DemoApplication.exe
 ```
 
-The full source code for this topic is at: [DemoPlugin/Step05](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step05)
+The full source code for this topic is at: [DemoPlugin/Step05](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step05)
 
-You can find the `DemoApplication` class here: [DemoApplication.cs](https://github.com/Loupedeck/LoupedeckPluginSdk/tree/master/DemoPlugin/Step05/DemoPlugin/DemoApplication.cs)
+You can find the `DemoApplication` class here: [DemoApplication.cs](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step05/DemoPlugin/DemoApplication.cs)
 
 ## Steps
 
