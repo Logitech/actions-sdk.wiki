@@ -32,7 +32,7 @@ ZIP archive must contain in the /metadata folder a LoupedeckPackage.yaml file wi
 Recommended archive structure:
 ```
 metadata/LoupedeckPackage.yaml     -- plugin manifest
-metadata/plugin_icon_256x256.png   -- plugin icon
+metadata/Icon256x256.png           -- plugin icon
 bin/win/                -- binaries for Windows version of plugin, add only if Windows is supported
 bin/mac/                -- binaries for Mac version of plugin, add only if Mac is supported
 ```
