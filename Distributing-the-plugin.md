@@ -1,4 +1,3 @@
-# Distributing the Plugin
 A plugin can be distributed via Loupedeck Marketplace to all other users or sharing the .lplug4 -file locally.
 
 
