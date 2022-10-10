@@ -1,29 +1,21 @@
-The plugin can be distributed via sharing the .lplug4 file or delivering it to the Loupedeck Marketplace. Here are the instructions, how to submit your plugin to Marketplace:
+# Distributing the Plugin
+A plugin can be distributed via Loupedeck Marketplace to all other users or sharing the .lplug4 -file locally.
+
+
+## Submitting a plugin to the Marketplace:
 
 - Please ensure you’ve tested the plugin properly with the supported hardware and the software
-- Pack the plugin to .lplug4 file. Instructions below.
-- Send an email to address: [marketplace@loupedeck.com](mailto:marketplace@loupedeck.com)
-- Please send one plugin per email
+- Ensure that the plugin icon is in the metadata/ -subfolder under the plugin folder
+- Pack the plugin to .lplug4 file. Instructions below
+- Deliver the plugin using the submission form at [https://marketplace.loupedeck.com/contribute](https://marketplace.loupedeck.com/contribute)
 
-**Example Email Template**:
 
-**Name:** SpotifyPremum
-**Version:** 2.0.0
-**Contact Name:** Daniel Developer (this will not be published)
-**Windows Support:** Yes
-**Mac Support:** Yes
-**Lisence:** MIT
-**Description:** Good description of the plugin and possible installation instructions if extra steps are required after the installation. 
+## Packaging plugin to an .lplug4 file
 
-**Attachments:**
-**Plugin:** packaged as .lplug4 file. Attach to the email. You can also include a download link for the .lplug4 package
-**Icon:** Attach a 256x256px png plugin icon to be used in the Marketplace.
-
-**Disclaimer:**
-Loupedeck reserves right to edit the description, icon and images to match with the rest of the Marketplace content.
-By sending the content to marketplace email-address, the developer agrees that it can be published to Loupedeck Marketplace and agrees to the Loupedeck Software License terms: https://loupedeck.com/software-licence-agreement/
+An .lplug4 file is essentially a zip file with a specifc format and a yaml-configuration file.
 
 **.lplug4 packaging information:**
+
 - Please check that the metadata file matches with the claimed operating system support.
 - Loupedeck software includes specific package installer that does all needed work to install the plugin to Loupedeck Plugin directory and run all needed installation methods. The input for Loupedeck Plugin Package Installer is a ZIP archive with .lplug4 extension. To build it you can use your favorite archive tool, we prefer a free and open source [7-Zip](https://www.7-zip.org/download.html).
 - Recommended name for the .lplug4 package: pluginName_version.lplug4 example: SpotifyPremium_1_0.lplug4.
@@ -31,13 +23,13 @@ ZIP archive must contain in the /metadata folder a LoupedeckPackage.yaml file wi
 
 Recommended archive structure:
 ```
-metadata/LoupedeckPackage.yaml     -- plugin manifest
-metadata/Icon256x256.png           -- plugin icon
-bin/win/                -- binaries for Windows version of plugin, add only if Windows is supported
-bin/mac/                -- binaries for Mac version of plugin, add only if Mac is supported
+metadata/LoupedeckPackage.yaml   -- plugin manifest
+metadata/Icon256x256.png         -- plugin icon
+bin/win/       -- binaries for Windows version of plugin, add only if Windows is supported
+bin/mac/       -- binaries for Mac version of plugin, add only if Mac is supported
 ```
 
-- The yaml file is searched from the metadata/ folder and from the root folder of .lplug4 package
+- The yaml and the icon file is searched from the metadata/ folder of the .lplug4 package
 
 - The YAML manifest has the following format (the user modifiable fields are in <> brackets)
 ```
@@ -65,6 +57,7 @@ pluginFolderMac: <Folder for Mac binaries, add only if Mac is supported>
 - **licenseUrl**: URL to license.
 
 Additional fields:
+
 - **author**: Name of the author that will be displayed in Marketplace.
 - **copyright**: Author copyright.
 - **supportedDevices**: use “- LoupedeckCt” for Loupedeck CT (and/or) “- LoupedeckLive” for Loupedeck Live.
