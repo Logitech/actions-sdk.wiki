@@ -22,6 +22,6 @@ to indicate if a plugin is having API-only actions, set the following flag in th
 
 ```public override Boolean UsesApplicationApiOnly => true;```
 
-Plugins with this flag set to true can be connected to any profile and are accessible from the Action Panel
+Plugins with this flag set to true can be connected to any profile and are accessible from the Action Panel.
 
 !["Plugins" dialog](images/UI-PluginList.png)

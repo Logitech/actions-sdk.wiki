@@ -7,4 +7,4 @@ To start debugging the plugin project in Visual Studio:
 
 You can set breakpoints, navigate code, inspect data, and do any other debugging activity.
 
-You can debug a Loupedeck plugin in exactly the same way as you [debug any other C# project](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-debugger).
+You can debug a Loupedeck plugin in the same way as you [debug any other C# project](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-debugger).
