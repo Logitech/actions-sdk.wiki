@@ -59,6 +59,6 @@ The full source code for this topic is at [DemoPlugin/Step01](https://github.com
 
 1. Start the Loupedeck software. Wait until the Loupedeck configuration UI opens.
 
-1. Ensure that the "Demo" application is shown in the applications dropdown list.
+1. Unhide the "Demo" plugin on the "Hide and show plugins" tab of the Action panel. The plugin should be now shown in the UI.
 
 ![Demo plugin in the application dropdown list](images/DemoPluginInList.png)
