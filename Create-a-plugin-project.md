@@ -27,7 +27,7 @@ The full source code for this topic is at: [DemoPlugin/Step01](https://github.co
 1. Execute the following command:
 
     ```
-    "C:\Program Files (x86)\Loupedeck\Loupedeck2\LoupedeckPluginTool.exe" g -name=Demo
+    "C:\Program Files (x86)\Loupedeck\Loupedeck2\LoupedeckPluginTool.exe" generate -name=Demo
     ```
 
 1. `DemoPlugin` directory is created.

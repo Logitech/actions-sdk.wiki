@@ -17,14 +17,14 @@ Once you download the tool, unpack it to some location, then execute following c
 
 ```
 cd <PROJECTS LOCATION>
-<TOOL LOCATION>\LoupedeckPluginTool.exe g -name=<PLUGIN NAME>
+<TOOL LOCATION>\LoupedeckPluginTool.exe generate -name=<PLUGIN NAME>
 ```
 
 **Mac**
 
 ```    
 cd <PROJECTS LOCATION>
-mono <TOOL LOCATION>/LoupedeckPluginTool.exe g -name=<PLUGIN NAME>
+mono <TOOL LOCATION>/LoupedeckPluginTool.exe generate -name=<PLUGIN NAME>
 ```
 
 Where

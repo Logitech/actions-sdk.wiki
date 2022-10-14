@@ -26,7 +26,7 @@ Similar to the generation of project files for Windows, there is a command line 
 1. Assuming you have unpacked the LoupedeckPluginTool to ~/Downloads folder
 
     ```
-   mono ~/Downloads/LoupedeckPluginTool.exe g -name=Demo
+   mono ~/Downloads/LoupedeckPluginTool.exe generate -name=Demo
     ```
    This should create the project files in ~/sources/DemoPlugin directory
 
