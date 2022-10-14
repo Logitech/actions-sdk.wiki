@@ -4,6 +4,7 @@ In terms of using the applications plugins are divided into two classes:
 
 * The first class is the plugins for applications. These plugins are visible in the application section; they generally require an application to be in the foreground to execute commands.
 * The other type of plugins do not require an application to be in the foreground or any application to be running locally at all. For example, Twitch and Philips Hue plugins are using remote services directly.
+
 !["Applications" dialog](images/UI-ApplicationsList.png)
 
 You can specify whether your plugin requires an associated application by changing the following flag in your Plugin class:
@@ -21,4 +22,5 @@ to indicate if a plugin is having API-only actions, set the following flag in th
 ```public override Boolean UsesApplicationApiOnly => true;```
 
 Plugins with this flag set to true can be connected to any profile and are accessible from the Action Panel
+
 !["Plugins" dialog](images/UI-PluginList.png)
