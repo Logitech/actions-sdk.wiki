@@ -1,10 +1,12 @@
 ## Overview
 
-This topic covers the creation of a Visual Studio project for a Loupedeck plugin in Windows.
+To begin the Loupdeck demo plugin walkthrough, we need to create a .NET project for the plugin. There are two alternatives to achieve this:
 
-This plugin does not have any functionality yet, but it is already visible in the Loupedeck configuration UI.
+- Download the demo plugin skeleton project from [DemoPlugin/Step01](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step01). This plugin does not have any functionality yet, but it is already visible in the Loupedeck configuration UI.
 
-The full source code for this topic is at [DemoPlugin/Step01](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step01).
+- Create the demo plugin project using the Loupedeck Plugin Tool. The generated project contains already some functionality as an example.
+
+The instructions below are based on the latter alternative.
 
 ## Steps
 
@@ -12,7 +14,7 @@ The full source code for this topic is at [DemoPlugin/Step01](https://github.com
 
 1. Stop Loupedeck.
 
-1. Download and unpack the Loupedeck Plugin Tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction, we assume that you unpacked the tool to ~/Downloads directory.
+1. Download and unpack the Loupedeck Plugin Tool for Windows from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction, we assume that you unpacked the tool to ~/Downloads directory.
 
 1. Open the Command Prompt.
 

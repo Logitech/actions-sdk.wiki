@@ -1,9 +1,9 @@
-To develop a Loupedeck plugin, you need: 
-* Basic knowledge of .NET and C# development. 
+To develop a Loupedeck plugin, you need:
+* Basic knowledge of .NET and C# development.
 * Understanding of the software or hardware that you want to integrate with the Loupedeck software.
-* A powerful enough computer running Windows 10 or MacOS, with a free USB type A or type C port to connect to a Loupedeck console. 
+* A powerful enough computer running Windows 10/11 or macOS, with a free USB type A or type C port to connect to a Loupedeck console.
 * Local admin rights on your computer.
-* A .NET IDE. We recommend Microsoft Visual Studio 2019 (for example, the free Microsoft Visual Studio Community, or its Professional/Enterprise editions) or Microsoft Visual Studio for Mac. See the notes below for possible alternatives. 
+* A .NET IDE. We recommend Microsoft Visual Studio 2019 (for example, the free Microsoft Visual Studio Community, or its Professional/Enterprise editions) or Microsoft Visual Studio for Mac. See the notes below for possible alternatives.
 * A Loupedeck CT or Loupedeck Live console for testing the plugin.
 
 **NOTE:**
