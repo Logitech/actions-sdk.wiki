@@ -19,7 +19,7 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
 1. Inherit the `CounterAdjustment` class from the `PluginDynamicAdjustment` class:
 
     ```
-    class CounterAdjustment : PluginDynamicAdjustment
+    public class CounterAdjustment : PluginDynamicAdjustment
     ```
 
 1. Add a private counter field and set it to `0`:
@@ -28,10 +28,11 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
     private Int32 _counter = 0;
     ```
 
-1. Create an empty, parameterless constructor and set the command display name, description, and group name in the parent constructor parameters. To indicate that the adjustment has a reset functionality, set the last parameter to `true`:
+1. Create an empty, parameterless constructor and set the command display name, description, and group name in the parent constructor parameters. To indicate that the adjustment has a reset functionality, set the parameter `hasReset` to `true`:
 
     ```
-    public CounterAdjustment() : base("Counter", "Counts rotation ticks", "Tools", true)
+    public CounterAdjustment()
+        : base(displayName: "Counter", description: "Counts rotation ticks", groupName: "Adjustments", hasReset: true)
     {
     }
     ```
@@ -39,9 +40,9 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
 1. Overwrite the `ApplyAdjustment` method that is called every time a user rotates the encoder to which this adjustment is assigned:
 
     ```
-    protected override void ApplyAdjustment(String actionParameter, Int32 ticks)
+    protected override void ApplyAdjustment(String actionParameter, Int32 diff)
     {
-        this._counter += ticks; // increase or decrease counter on the number of ticks
+        this._counter += diff; // Increase or decrease the counter by the number of ticks.
     }
     ```
 
@@ -50,7 +51,7 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
     ```
     protected override void RunCommand(String actionParameter)
     {
-        this._counter = 0; // reset counter to 0
+        this._counter = 0; // Reset the counter.
     }
     ```
 
@@ -58,25 +59,22 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
 
 
     ```
-    protected override String GetAdjustmentValue(String actionParameter)
-    {
-        return this._counter.ToString();
-    }
+    protected override String GetAdjustmentValue(String actionParameter) => this._counter.ToString();
     ```
 
 1. To inform Loupedeck that the adjustment value has changed, call the `AdjustmentValueChanged` method:
 
     ```
-    protected override void ApplyAdjustment(String actionParameter, Int32 ticks)
+    protected override void ApplyAdjustment(String actionParameter, Int32 diff)
     {
-        this._counter += ticks; // increase or decrease counter on the number of ticks
-        this.AdjustmentValueChanged(); // adjustment value has changed
+        this._counter += diff; // Increase or decrease the counter by the number of ticks.
+        this.AdjustmentValueChanged(); // Notify the Loupedeck service that the adjustment value has changed.
     }
 
     protected override void RunCommand(String actionParameter)
     {
-        this._counter = 0; // reset counter to 0
-        this.AdjustmentValueChanged(); // adjustment value has changed
+        this._counter = 0; // Reset the counter.
+        this.AdjustmentValueChanged(); // Notify the Loupedeck service that the adjustment value has changed.
     }
     ```
 
@@ -88,7 +86,7 @@ You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://
 
 1. In the applications dropdown list, select Demo.
 
-1. On the left pane, under Rotation Adjustments, expand the Demo node, then expand the Tools group and ensure that the Counter adjustment is there.
+1. On the left pane, under Rotation Adjustments, expand the Demo node, then expand the `Adjustments` group and ensure that the Counter adjustment is there.
 
 1. Drag and drop the Counter command to any encoder.
 

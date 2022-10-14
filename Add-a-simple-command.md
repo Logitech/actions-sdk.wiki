@@ -27,7 +27,8 @@ You can find the `ToggleMuteCommand` class here: [ToggleMuteCommand.cs](https://
 1. Create an empty, parameterless constructor and set the command display name, description, and group name in the parent constructor parameters:
 
     ```
-    public ToggleMuteCommand() : base("Toggle Mute", "Toggles audio mute state", "Audio")
+    public ToggleMuteCommand()
+        : base(displayName: "Toggle Mute", description: "Toggles audio mute state", groupName: "Audio")
     {
     }
     ```
