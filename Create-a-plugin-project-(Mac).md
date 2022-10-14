@@ -1,14 +1,14 @@
 ## Overview
 
-Similar to the generation of project files for Windows, there is a command line .NET-based tool that generates the needed project and solution files for macOS. Just like with the other portable .NET binaries you need to use 'mono' to launch it.  In the instruction below symbol '~' (Tilda) denotes the file path to the user's home directory. It can be used interchangeably with /Users/USERNAME where USERNAME is the login name of the currently logged-on user.
+Similar to the generation of project files for Windows, there is a command line .NET-based tool that generates the needed project and solution files for macOS. Just like with the other portable .NET binaries you need to use 'mono' to launch it. In the instruction below the symbol '~' denotes the file path to the user's home directory. It can be used interchangeably with /Users/USERNAME where USERNAME is the login name of the currently logged-on user.
 
 ## Steps
 
 1. Make sure that the Loupedeck software is installed.
 
-1. Stop Loupedeck service from the taskbar.
+1. Stop the Loupedeck service from the menu bar.
 
-1. Download and unpack the Loupedeck Plugin Tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction we assume that you unpacked the tool to ~/Downloads )
+1. Download and unpack the Loupedeck Plugin Tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction, we assume that you unpacked the tool to ~/Downloads directory.
 
 1. Open the Terminal.
 

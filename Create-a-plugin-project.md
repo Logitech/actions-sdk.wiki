@@ -1,5 +1,3 @@
-# Create a plugin project (Windows)
-
 ## Overview
 
 This topic covers the creation of a Visual Studio project for a Loupedeck plugin in Windows.
