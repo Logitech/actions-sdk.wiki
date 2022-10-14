@@ -1,4 +1,4 @@
-# Plugins, associated with applications and application-less plugins
+## Plugins, associated with applications and application-less plugins
 
 In terms of using the applications plugins are divided into two classes:
 
@@ -11,9 +11,10 @@ You can specify whether your plugin requires an associated application by changi
 
 ```public override Boolean HasNoApplication => true;```
 
-# Plugins with shortcuts and API-only plugins
+## Plugins with shortcuts and API-only plugins
 
 In Loupedeck, there are two distinct types of actions:
+
 * Shortcuts, which essentially are key combinations that Loupedeck sends on behalf of the user and
 * API-based actions, those that are controlling target application/service using dedicated API (for example, OBS can be controlled via WebSocket using  [obs-websocket plugin](https://github.com/Palakis/obs-websocket) )
 
