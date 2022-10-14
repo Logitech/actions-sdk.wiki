@@ -6,7 +6,7 @@ To begin the Loupdeck demo plugin walkthrough, we need to create a .NET project 
 
 - Create the demo plugin project using the Loupedeck Plugin Tool. The generated project contains already some functionality as an example.
 
-The instructions below are based on the latter alternative.
+The instructions below describe the latter alternative on Windows.
 
 ## Steps
 
