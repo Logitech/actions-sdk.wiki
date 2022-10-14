@@ -2,15 +2,15 @@
 
 By default, when Loupedeck needs to draw a button image, it uses the display name of the command that is assigned to this button.
 
-However, plugin can change this behavior so that any image can be used for that. To get Loupedeck know that a custom image should be used, `GetCommandImage` method of dynamic command class must be overwritten.
+However, the plugin can change this behavior so that any image can be used for that. To inform Loupedeck that a custom image should be used, `GetCommandImage` method of the `PluginDynamicCommand` class must be overwritten.
 
-Moreover, if plugin wants to change button image at runtime (when command state changes), it can call `ActionImageChanged` method of dynamic command class to inform Loupedeck about that.
+Moreover, if the plugin wants to change a button image at runtime (when the command state changes), the plugin can call `ActionImageChanged` method to inform Loupedeck about that.
 
-In this example, we will create a simple dynamic command that toggles its state when user presses a button. When command state changes, command requests redraw of the button image.
+In this example, we will create a simple dynamic command that toggles its state when the user presses a button. When the command state changes, the command requests redrawing the button image.
 
 ## Steps
 
-1. First, create a `ToggleSwitchButton` simple dynamic command that toggles internal boolean `_toggleState` flag on every button press. See [Add a simple command](Add-a-simple-command) for more information about creating simple dynamic commands.
+1. First, create a `ToggleSwitchButton` simple dynamic command that toggles the internal boolean `_toggleState` flag on every button press. See [Add a simple command](Add-a-simple-command.md) for more information about creating simple dynamic commands.
 
 ```
 namespace Loupedeck.DemoPlugin
@@ -35,7 +35,7 @@ namespace Loupedeck.DemoPlugin
 
 2. Add two images for "on" and "off" states to the plugin project. They must be in PNG format and have 80x80 pixels size. Build action for these files must be set to "Embedded Resource". In this example, "ToggleSwitchButton0.png" and "ToggleSwitchButton1.png" images are used.
 
-3. Add 2 string class members that will hold the image resource paths. In constructor, set these members to the full path of these files. Note that call to `EmbeddedResources.FindFile()` method eliminates the need to know exact path to these files.
+3. Add 2 string class members that will hold the image resource paths. In the constructor, set these members to the full path of these files. Note that call to `EmbeddedResources.FindFile()` method eliminates the need to know the exact path to these files.
 
 ```
 private readonly String _image0ResourcePath;
@@ -64,7 +64,7 @@ protected override BitmapImage GetCommandImage(String actionParameter, PluginIma
 }
 ```
 
-5. Make call of `ActionImageChanged` method when the command state changes:
+5. Call the `ActionImageChanged` method when the command state changes:
 
 ```
 protected override void RunCommand(String actionParameter)
@@ -121,7 +121,7 @@ namespace Loupedeck.DemoPlugin
 
 Here is an example.
 
-Note that `MyImage.png` file must be added to plugin project as embedded resource.
+Note that `MyImage.png` file must be added to the plugin project as an embedded resource.
 
 ```
 protected override BitmapImage GetCommandImage(String actionParameter, PluginImageSize imageSize)

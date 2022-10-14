@@ -1,17 +1,17 @@
 ## Overview
 
-Dynamic folder (also known as "Control center") is a dynamic workspace that is fully controlled by plugin.
+A dynamic folder (also known as "Control center") is a dynamic workspace that is fully controlled by a plugin.
 
-* Like a normal workspace, dynamic folder contains touch pages, encoder pages and wheel tools.
-* Unlike a normal workspace, users cannot add any items to it, the whole content is defined by plugin.
+* Like a normal workspace, a dynamic folder contains touch pages, encoder pages and wheel tools.
+* Unlike a normal workspace, users cannot add any items to it, the whole content is defined by a plugin.
 
-Dynamic folder is represented in UI by a command that can be assigned to any touch or physical button. Dynamic folder is opened by pressing this button on the CT or Live device. Dynamic folder is closed by pressing special "Back" button, by pressing device Home button, by executing any change workspace or change page command, or when active application is changed.
+A dynamic folder is represented in the UI by a command that can be assigned to any touch or physical button. A dynamic folder can be opened by pressing this button on the Loupedeck device.
 
 ## Implementation
 
 ### Add command folder to plugin
 
-To add a command folder to a plugin, developer needs to:
+To add a command folder to a plugin, the developer needs to:
 
 1. Add a class inherited from `PluginDynamicFolder` class to the plugin project;
 
@@ -19,7 +19,7 @@ To add a command folder to a plugin, developer needs to:
 public class TaskSwitcherDynamicFolder : PluginDynamicFolder
 ```
 
-2. Set folder parameters in constructor:
+2. Set folder parameters in the constructor:
 
 ```
 public TaskSwitcherDynamicFolder()
@@ -31,25 +31,25 @@ public TaskSwitcherDynamicFolder()
 ```
 
 3. Define commands, adjustments and wheel tools that this workspace will contain;
-4. (optionally) Define actions display names, images, action behavior.
+4. (optionally) Define actions display names, images and action behavior.
 
 ### Loading and unloading
 
 * To execute some code at folder loading, override `Load` method (is called during plugin load).
 * To execute some code at folder unloading, override `Unload` method (is called during plugin unload).
 
-Do not execute any code in dynamic folder constructor, except setting folder parameters.
+Do not execute any code in the dynamic folder constructor, except setting folder parameters.
 
 ### Activation and deactivation
 
-* To execute some code at folder activation, override `Activate` method (is called when the first instance of folder is open on the connected devices).
-* To execute some code at folder deactivation, override `Deactivate` method (is called when the last instance of folder is closed on the connected devices).
+* To execute some code at folder activation, override `Activate` method (the method is called when the first instance of the folder is open on the connected devices).
+* To execute some code at folder deactivation, override `Deactivate` method (the method is called when the last instance of the folder is closed on the connected devices).
 
-As an example, in `Activate` method you may want to subscribe to application events, and in `Deactivate` method to unsubscribe from those. Plugin does not need to process application events if dynamic folder is not visible on the device.
+As an example, in `Activate` method you may want to subscribe to application events, and in `Deactivate` method to unsubscribe from those. The plugin does not need to process application events if the dynamic folder is not visible on the device.
 
 ### Folder button display name and image
 
-By default, button that opens dynamic folder shows the dynamic folder display name defined in constructor:
+By default, the button that opens a dynamic folder shows the dynamic folder display name defined in the constructor:
 
 ```
 public NumpadDynamicFolder()
@@ -76,21 +76,21 @@ protected override BitmapImage GetButtonImage(PluginImageSize imageSize)
 }
 ```
 
-These methods should return `null` if display name or image are not available.
+These methods should return `null` if the display name or the image is not available.
 
 ### Navigation modes
 
 The following modes are available:
 
-* `None` -  navigation is fully done by plugin developer.
+* `None` -  navigation is fully done by the plugin developer.
 * `ButtonArea` - "Back" button is automatically inserted on every touch page in the left top corner. This is the default mode.
-* `EncodeArea` - "Back" button is automatically inserted at the top of the left encoder page area. This is possible only if dynamic folder does not define any encoder actions (neither rotation nor reset ones).
+* `EncodeArea` - "Back" button is automatically inserted at the top of the left encoder page area. This is possible only if the dynamic folder does not define any encoder actions (neither rotation nor reset ones).
 
-Navigation mode can be changed by setting `Navigation` property in the constructor.
+Navigation mode can be changed by setting the `Navigation` property in the constructor.
 
-### Adding navigation buttons in code
+### Adding navigation buttons in the code
 
-If plugin developer set navigation mode to `None`, then she can insert navigation buttons in code.
+If the plugin developer sets the navigation mode to `None`, then she can insert navigation buttons in the code.
 
 The following action names should be used:
 
@@ -107,14 +107,14 @@ Use the following methods:
 * `GetEncoderPressActionNames` - to define encoder "reset" commands;
 * `GetWheelToolNames` - to define wheel tools.
 
-Plugin developer should use these methods to create action names:
+The plugin developer should use these methods to create action names:
 
 * `CreateCommandName` - for commands;
 * `CreateAdjustmentName` - for adjustments.
 
-Dynamic folder will automatically create more pages if actions do not fit one page.
+A dynamic folder will automatically create more pages if the actions do not fit on one page.
 
-Dynamic folder will automatically add navigation actions depending on selected navigation mode.
+A dynamic folder will automatically add navigation actions depending on the selected navigation mode.
 
 ```
 public override IEnumerable<String> GetButtonPressActionNames()
@@ -137,23 +137,23 @@ public override IEnumerable<String> GetButtonPressActionNames()
 }
 ```
 
-Dynamic page can inform service that list of actions or wheel tools has changed by calling these methods:
+A dynamic page can inform the Loupedeck service that the list of actions or wheel tools has changed by calling these methods:
 
 * `ButtonActionNamesChanged` - for commands (including "reset" commands of encoders)
 * `EncoderActionNamesChanged` - for adjustments
 
 ### Define action display names and images
 
-Dynamic folder can define display names and images for commands and adjustments by overriding the following methods:
+A dynamic folder can define display names and images for commands and adjustments by overriding the following methods:
 
 * `GetCommandDisplayName`
 * `GetCommandImage`
 * `GetAdjustmentDisplayName`
 * `GetAdjustmentImage`
 
-These methods should return `null` if display name or image are not available.
+These methods should return `null` if the display name or the image is not available.
 
-Service first tries to get image and then (if no image is available) uses display name to generate button image.
+The Loupedeck service first tries to get the image and then, if no image is available, uses the display name as the button image.
 
 ```
 public override String GetCommandDisplayName(String actionParameter, PluginImageSize imageSize) =>
@@ -165,14 +165,14 @@ public override BitmapImage GetCommandImage(String actionParameter, PluginImageS
 
 ### Define adjustment values
 
-To return adjustment value, override `GetAdjustmentValue` method:
+To return the adjustment value, override the `GetAdjustmentValue` method:
 
 ```
 public override String GetAdjustmentValue(String actionParameter) =>
     this.TryGetVolume(actionParameter, out var volume) ? volume.ToString("D") : null;
 ```
 
-To inform service that adjustment value has changed, call `AdjustmentValueChanged` method:
+To inform the Loupedeck service that the adjustment value has changed, call the `AdjustmentValueChanged` method:
 
 ```
 private void OnVolumeChanged(Object sender, VolumeMixerItemEventArgs e) =>
@@ -196,7 +196,7 @@ public override void RunCommand(String actionParameter)
 
 ## Closing the Dynamic Folder
 
-The folder can also be closed programmatically with: `this.Close();`
+The folder can also be closed programmatically with `this.Close();`.
 
 This might be useful when the dynamic folder is used to switch between several options. But please be consistent with the use. The recommendation is to either close the folder after each command or don't close it at all and let the user navigate out of it.
 
@@ -215,7 +215,7 @@ There's no programmatic way to open the folder but the Loupedeck Service control
 
 ## Low level events
 
-As alternative to reacting to actions, plugin developer might choose to react to low level commands:
+As an alternative to reacting to actions, the plugin developer might choose to react to low-level commands:
 
 * `ProcessButtonEvent` - override to process physical button presses;
 * `ProcessEncoderEvent` - override to process encoder rotations;
@@ -231,7 +231,7 @@ As alternative to reacting to actions, plugin developer might choose to react to
     * VerticalSwipe
     * TwoFingerTap
 
-If dynamic folder handles low level event, it should return `true`.
+If the dynamic folder handles a low-level event, it should return `true`.
 
 ```
 public override Boolean ProcessButtonEvent(String actionParameter, DeviceButtonEvent buttonEvent)

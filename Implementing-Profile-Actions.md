@@ -6,26 +6,26 @@ Profile action is a special type of [actions with parameters](Add-a-command-with
 With profile actions:
 
 * UI does not show all possible parameter values in the actions list;
-* in most cases it is not possible to predict parameter list;
+* in most cases it is not possible to predict the parameter list;
 * parameters are entered by users in UI;
 * profile actions with actual parameters are stored in application profiles.
 
 They are called _profile_ actions because the actual profile actions are stored in application _profiles_.
 
-Existing [actions with parameters](Add-a-command-with-a-parameter) can be easily converted to profile actions by calling `MakeProfileAction()` method in dynamic action constructor.
+Existing [actions with parameters](Add-a-command-with-a-parameter) can be easily converted to profile actions by calling the `MakeProfileAction()` method in the dynamic action constructor.
 
 ### Profile action types
 
 * `"text"` - any text, is represented in UI as a label and a text box.
-* `"execute"` - path to executable file to run.
-* `"list"` - item from the list, is represented in UI as a label and a combo box.
-* `"tree"` - multi-level selection; currently only 2 level comboboxes are supported.
+* `"execute"` - path to the executable file to run.
+* `"list"` - an item from the list, is represented in the UI as a label and a combo box.
+* `"tree"` - multi-level selection; currently only 2-level combo boxes are supported.
 
-Plugin providers data for "list" and "tree" actions by overriding the `GetProfileActionData()` method of dynamic action.
+The plugin provides data for "list" and "tree" actions by overriding the `GetProfileActionData()` method of dynamic action.
 
 ### Labels
 
-Profile action type can be complemented with a label to show in UI, e.g.:
+The profile action type can be complemented with a label to show in UI, e.g.:
 
 * `"text;Enter chat message to send:"`
 * `"list;Select album to play:"`
@@ -34,11 +34,11 @@ Profile action type can be complemented with a label to show in UI, e.g.:
 
 ### Create profile action ("text")
 
-As an example we will implement a profile action that sends user-defined chat message.
+As an example, we will implement a profile action that sends a user-defined chat message.
 
-1. In plugin project, create a class based on either `PluginDynamicCommand` or `PluginDynamicAdjustment` base class.
+1. In the plugin project, create a class based on either `PluginDynamicCommand` or `PluginDynamicAdjustment` base class.
 
-2. Call `MakeProfileAction` method in class constructor:
+2. Call the `MakeProfileAction` method in the class constructor:
 
 ```
 this.MakeProfileAction("text;Enter chat message to send:");
@@ -52,13 +52,13 @@ protected override void RunCommand(String actionParameter) => Chat.SendMessage(a
 
 ### Create profile action ("tree")
 
-As an example we will implement a profile action that starts Windows Settings applications.
+As an example, we will implement a profile action that starts Windows Settings applications.
 
-Windows Settings applications are grouped in categories, so UI should show 2 levels of comboboxes: for categories and for applications within a selected category.
+Windows Settings applications are grouped in categories, so UI should show two levels of combo boxes: for categories and for applications within a selected category.
 
-1. In plugin project, create a class based on either `PluginDynamicCommand` or `PluginDynamicAdjustment` base class.
+1. In the plugin project, create a class based on either `PluginDynamicCommand` or `PluginDynamicAdjustment` base class.
 
-2. Call `MakeProfileAction` method in class constructor:
+2. Call the `MakeProfileAction` method in the class constructor:
 
 ```
 this.MakeProfileAction("tree");

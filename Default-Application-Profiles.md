@@ -1,4 +1,4 @@
-# Overview
+# Default Application Profiles
 
 Default application profiles should be used only with application plugins.
 
@@ -17,19 +17,19 @@ If the application plugin is updated and has a new version of the default profil
 
 
 # Creating Default profiles
-To create `DefaultProfileXX.lp4` files, create the regular profile in the UI and use export feature to save it as DefaultProfile -file. 
+To create `DefaultProfileXX.lp4` files, create the regular profile in the UI and use the export feature to save it as a DefaultProfile file.
 
 ## To export a profile: 
 
 ### Create a new application profile in Loupedeck:
 
-From the profile dropdown select the application and click three dots next to it, then click add profile. Add actions from the plugin to the profile and create the layout. 
+From the profile dropdown, select the application and click the three dots next to it, then click "Add profile". Add actions from the plugin to the profile and create the layout.
 
 ### Export the profile: 
 
-From the profile dropdown in Loupedeck software, select three dots next to the selected profile and select the profile you want to export and select three dots next to it to select Export profile. 
+From the profile dropdown in the Loupedeck software, select the three dots next to the selected profile and select the profile you want to export. Then select the three dots next to it to select "Export profile".
 
-Note: We recommend not to edit zip profile folders manually, as personal information, such as your account name, may remain visible.
+Note: It is not recommended to edit the zip profile folders manually, as personal information, such as your account name, may remain visible.
 
 # Naming 
 
@@ -50,7 +50,7 @@ To make different default profiles for Windows and Mac, use the `win` and `mac` 
 
 # Adding default profiles to plugin project:
 
-The default application profiles are added as an embedded resource in Visual Studio or other IDE. 
+The default application profiles are added as an embedded resource in Visual Studio or another IDE.
 We recommend adding the default profiles under `DefaultProfile` folder, but it's not required.
 
 [More information about embedding a resource to a project.](https://docs.microsoft.com/en-us/dotnet/core/extensions/create-resource-files)

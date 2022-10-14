@@ -4,7 +4,7 @@ To create a simple adjustment, add to the plugin project a class inherited from 
 
 As an example, let's add a simple adjustment to the Demo plugin that increases or decreases the counter based on the number of ticks with which the encoder is rotated.
 
-The full source code for this topic is at: [DemoPlugin/Step04](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step04)
+The full source code for this topic is at [DemoPlugin/Step04](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step04)
 
 You can find the `CounterAdjustment` class here: [CounterAdjustment.cs](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step04/DemoPlugin/CounterAdjustment.cs)
 

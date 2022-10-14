@@ -9,7 +9,7 @@ In generated files, the Plugin Generator tool:
 The tool is available for download from Loupedeck site:
 
 * [Windows version](https://support.loupedeck.com/loupedeck-plugin-sdk-tools-for-windows)
-* [MacOS version](https://support.loupedeck.com/loupedeck-plugin-sdk-tool-for-mac) 
+* [macOS version](https://support.loupedeck.com/loupedeck-plugin-sdk-tool-for-mac)
 
 Once you download the tool, unpack it to some location, then execute following commands in command prompt (`cmd` in Windows and Terminal in MacOS):
 
@@ -31,7 +31,7 @@ Where
 
 * `<PROJECTS LOCATION>` is the file system path where you want your project files to reside;
 * `<TOOL LOCATION>` is the file system path where you have unpacked the Loupedeck Plugin Tool;
-* `<PLUGIN NAME>` is the desired name for your plugin. Note that the tool automatically adds 'Plugin' suffix to the name, so if <PLUGIN NAME> is, say, `MyFirst` then generated directory and project files will be named `MyFirstPlugin`.
+* `<PLUGIN NAME>` is the desired name for your plugin. Note that the tool automatically adds a 'Plugin' suffix to the name, so if <PLUGIN NAME> is, say, `MyFirst` then generated directory and project files will be named `MyFirstPlugin`.
 
 Sample values for projects and tools location can be:
 
@@ -40,7 +40,7 @@ Sample values for projects and tools location can be:
 * `<TOOL LOCATION>` is `%USERPROFILE%\Downloads\LoupedeckPluginToolUnpacked`
 * `<PROJECTS LOCATION>` is `%USERPROFILE%\Source` (default Visual Studio Project file location)
 
-**MacOS**
+**macOS**
 
 * `<TOOL LOCATION>` is `~/Downloads/LoupedeckPluginToolUnpacked`
 * `<PROJECT LOCATION>` is `~/source`

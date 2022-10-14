@@ -10,5 +10,5 @@
 * IPC interface: The inter-process communication interface allows you to coordinate concurrent program processes.
 * Plugin: A Loupedeck plugin is a C# dynamic library that implements several base classes from the Loupedeck SDK.
 * Profile: A collection of actions and their assignments to the console’s controls, specific to a particular application and/or workflow.
-* Profile action: A parameterized action that needs to be supplied with a parameter, for example play a sound.  
+* Profile action: A parameterized action that needs to be supplied with a parameter, for example, play a sound.
 * Wheel widget: An interactive element that can be assigned to the wheel on a Loupedeck CT console.

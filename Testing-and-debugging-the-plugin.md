@@ -9,7 +9,7 @@ Project files generated with the Plugin Generator already have all the necessary
 To debug your plugin, start the Loupedeck software using the built-in Visual Studio debugger. It is pre-configured in the project file. When you start the debugging session, the Loupedeck software stops. 
 
 1. To start debugging the plugin, switch the plugin solution to the Debug configuration.
-2. Press F5, or select Debug > Start Debugging, or click Start on the toolbar.
+2. Select Debug > Start Debugging, or click Start on the toolbar.
 
 You can set breakpoints, navigate code, inspect data, and do any other usual debugging activity.
 

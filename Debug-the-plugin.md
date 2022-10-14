@@ -1,6 +1,7 @@
 A plugin project comes with preset properties that start the Loupedeck software when you start debugging.
 
 To start debugging the plugin project in Visual Studio:
+
 1. Switch the plugin solution to Debug configuration.
 2. Select Debug > Start Debugging, or click Start on the toolbar.
 

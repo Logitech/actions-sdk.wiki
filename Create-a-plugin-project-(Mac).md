@@ -1,23 +1,23 @@
 ## Overview
 
-Similar to generation project files for Windows, there is a  command line .NET-based tool that generates the needed project- and solution files for MacOS.  Just like with others portable .NET binaries you need to use 'mono' to launch it.  In the instruction below symbol '~' (Tilda) denotes file path to user's home directory. It can be used interchangeably with /Users/USERNANE where USERNAME is the login name of currently logged on user.  
+Similar to the generation of project files for Windows, there is a command line .NET-based tool that generates the needed project and solution files for macOS. Just like with the other portable .NET binaries you need to use 'mono' to launch it.  In the instruction below symbol '~' (Tilda) denotes the file path to the user's home directory. It can be used interchangeably with /Users/USERNAME where USERNAME is the login name of the currently logged-on user.
 
 ## Steps
 
 1. Make sure that the Loupedeck software is installed.
 
-1. Stop Loupedeck service from the taskbar
+1. Stop Loupedeck service from the taskbar.
 
-1. Download and unpack Loupedeck Plugin Generator tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction we assume that you unpacked the tool to ~/Downloads ) 
+1. Download and unpack the Loupedeck Plugin Tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction we assume that you unpacked the tool to ~/Downloads )
 
-1. Open the Terminal
+1. Open the Terminal.
 
-1. Make sure Loupedeck is installed in the default folder
+1. Make sure that Loupedeck is installed in the default folder
     ```
     ls /Applications/Loupedeck.app
     ```
 
-1. Set the current directory to the place where you want to create the plugin project. A root directory for a project will be created with project file structure underneath. In this instruction we will create a ~/sources directory for all your projects. 
+1. Set the current directory to the place where you want to create the plugin project. A root directory for a project will be created with the project file structure underneath. In this instruction, we will create a ~/sources directory for all your projects.
 
     ```
    mkdir ~/sources

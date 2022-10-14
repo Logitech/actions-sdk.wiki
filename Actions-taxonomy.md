@@ -1,5 +1,5 @@
-The main purpose of Loupedeck plugins is to provide the user actions that are specific to an application or service that the plugin supports. 
-There are various types of actions that the plugins can provide.
+The main purpose of Loupedeck plugins is to provide the user actions that are specific to an application or service that the plugin supports.
+There are various types of actions that plugins can provide.
 
 ## Types of actions
 
@@ -7,7 +7,7 @@ There are two types of actions: commands for press and push actions and adjustme
 
 ### Command
 
-You can assign commands directly to the touch buttons, round or square hardware buttons, or to the encoder’s press action. Examples of these commands are _Mute system sounds_, _Copy_, or _Launch Windows Explorer_.
+You can assign commands directly to the touch buttons, round or square hardware buttons, or the encoder’s press action. Examples of these commands are _Mute system sounds_, _Copy_, or _Launch Windows Explorer_.
 
 ### Adjustment
 
@@ -15,7 +15,7 @@ You can assign an adjustment directly to the encoders or the wheel (Loupedeck CT
 
 ## Simple actions
 
-Simple actions are the most basic type of action available. They are building blocks for all other, more complex actions. Simple actions consist of commands and adjustments that you can assign to controls and execute without and any further configuration.
+Simple actions are the most basic type of action available. They are building blocks for all other, more complex actions. Simple actions consist of commands and adjustments that you can assign to controls and execute without any further configuration.
 
 
 ## Parametrized actions
@@ -34,19 +34,19 @@ The Loupedeck software treats a parameter as a random string. It is the plugin's
 
 ## Profile actions
 
-The association between a parametrized action and the actual parameter values is called a _profile action_. The reason for the name is that this association is now becoming a part of the profile (and stored with the profile) and it can then be used in the same way as simple commands and adjustments (assigned to controls, for example). 
+The association between a parametrized action and the actual parameter values is called a _profile action_. The reason for the name is that this association is now becoming a part of the profile (and stored with the profile) and it can then be used in the same way as simple commands and adjustments (assigned to controls, for example).
 
 ## Wheel Tool
 
-The Wheel Tool is an SDK concept behind the wheel pages. It allows a fine control of the layout, touch and rotation actions for the wheel in the Loupedeck CT console.
+The Wheel Tool is an SDK concept behind the wheel pages. It allows fine control of the layout, touch and rotation actions for the wheel in the Loupedeck CT console.
 
 ## Dynamic folders / Control center
 
-To manage objects that can appear and disappear dynamically (for example, running applications or lamps in Philips Hue), the Loupedeck software supports the concept of a _dynamic folder_. 
+To manage objects that can appear and disappear dynamically (for example, running applications or lamps in Philips Hue), the Loupedeck software supports the concept of a _dynamic folder_.
 
-A dynamic folder (also known as _control center_) is a dynamic workspace that is fully controlled by a plugin. 
+A dynamic folder (also known as _control center_) is a dynamic workspace that is fully controlled by a plugin.
 
 A dynamic folder contains touch pages, encoder pages, and wheel tools. However, you cannot add any items to the dynamic folder, as the content is defined by the plugin.
 
-The dynamic folder is represented on the UI by a command that you can assign to any touch or hardware button. The dynamic folder opens when you press this button on the Loupedeck CT or Loupedeck Live console. The dynamic folder closes when you press the special Back button or the console’s Home button, or when you change the workspace or page, or when you change the active application. 
+The dynamic folder is represented on the UI by a command that you can assign to any touch or hardware button. The dynamic folder opens when you press this button on the Loupedeck CT or Loupedeck Live console. The dynamic folder closes when you press the special Back button or the console’s Home button, or when you change the workspace or page, or when you change the active application.
 
