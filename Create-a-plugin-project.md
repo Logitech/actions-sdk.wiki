@@ -1,25 +1,27 @@
+# Create a plugin project (Windows)
+
 ## Overview
 
 This topic covers the creation of a Visual Studio project for a Loupedeck plugin in Windows.
 
 This plugin does not have any functionality yet, but it is already visible in the Loupedeck configuration UI.
 
-The full source code for this topic is at: [DemoPlugin/Step01](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step01)
+The full source code for this topic is at [DemoPlugin/Step01](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step01).
 
 ## Steps
 
 1. Make sure that the Loupedeck software is installed.
 
-1. Open the Loupedeck configuration UI] and log in with your Loupedeck developer credentials.
-
 1. Stop Loupedeck.
 
-1. Open the command prompt. For example, press `Win+R`, type "cmd" and click OK.
+1. Download and unpack the Loupedeck Plugin Tool for Mac from [Loupedeck Developer Page](https://developer.loupedeck.com/). In this instruction, we assume that you unpacked the tool to ~/Downloads directory.
 
-1. Set the current directory to the place where you want to create the plugin project. A root directory is created, so usually the place should be:
+1. Open the Command Prompt.
+
+1. Change the current directory to the location where you want to create the plugin project, for example:
 
     ```
-    cd %USERPROFILE%\source\repos
+    cd %USERPROFILE%\source
     ```
 
 1. Choose a name for your plugin. We use "Demo" in this example.
