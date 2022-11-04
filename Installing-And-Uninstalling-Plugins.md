@@ -41,29 +41,4 @@ Starting with version 5.0 Loupedeck supplies specific package installer that doe
 
 The input for Loupedeck Plugin Package Installer is a ZIP archive with ```.lplug4``` extension. To build it you can use your favorite archive tool, we prefer a free and open source [7-Zip](https://www.7-zip.org/download.html).
 
-ZIP archive must contain a `LoupedeckPackage.yaml` file with plugin manifest in YAML format.
-
-Recommended archive structure:
-``` 
-metadata/LoupedeckPackage.yaml   -- plugin manifest
-/bin/win/                -- binaries for Windows version of plugin
-/bin/mac/                -- binaries for Mac version of plugin
-```
-The YAML manifest has the following format ( the user modifiable fields are in <> brackets) 
-
-```
-type: plugin4
-name: <Name of the plugin>
-displayName: <Display name of the plugin>
-version: <version string>
-author: <author id>
-copyright: <copyright>
-
-supportedDevices: <Note if you support only one , remove another>
-    - LoupedeckCt  
-    - LoupedeckLive
-
-pluginFileName: <Plugin file name>
-pluginFolderWin: <Folder for windows binaries>
-pluginFolderMac: <Folder for mac binaries>
-```
+See details here: [Distributing the plugin](https://github.com/Loupedeck/PluginSdk/wiki/Distributing-the-plugin)
