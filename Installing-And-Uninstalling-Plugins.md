@@ -29,16 +29,26 @@ this.Assembly.ExtractFile("Loupedeck.Payload.plugin.loupedeck_plugin.py", plugin
 ```
 ## Install dependencies
 
-Loupedeck plugin should have a "copy" installation performed by copying plugin DLL to Loupedeck directory.
+Loupedeck plugin should have a "copy" installation performed by copying plugin DLL to a plugin folder under Loupedeck Plugins directory.
 
 If your plugin requires additional class libraries, there are 2 ways to install these additional dependencies:
 * Use [ILMerge](https://github.com/dotnet/ILMerge) tool (recommended).
-* Copy dependency DLLs together with plugin DLL.
+* Copy dependency DLLs together with plugin DLL to the plugin folder and restart the service.
 
 ## Using installer tool
 
 Starting with version 5.0 Loupedeck supplies specific package installer that does all needed work to install the plugin to Loupedeck Plugin directory and run all needed installation methods. The same tool LoupedeckPluginPackageInstaller.exe can uninstall the previously installed plugin. 
 
-The input for Loupedeck Plugin Package Installer is a ZIP archive with ```.lplug4``` extension. To build it you can use your favorite archive tool, we prefer a free and open source [7-Zip](https://www.7-zip.org/download.html).
+The input for Loupedeck Plugin Package Installer is a ZIP archive with ```.lplug4``` extension. To build it you can use the Plugin Tool available at [Loupedeck Developer page](https://developer.loupedeck.com).
 
 See details here: [Distributing the plugin](https://github.com/Loupedeck/PluginSdk/wiki/Distributing-the-plugin)
+
+## Restarting the service
+
+Manual plugin installation requires the service to be restarted. If the plugin project was generated with the Loupedeck Plugin Tool, the project's post-build tasks handle this automatically. The service restart can also be manually issued via the command line:
+
+Windows: `C:\Program Files (x86)\Loupedeck\Loupedeck2\LoupedeckServiceTool restart`
+
+Mac OS: `/Applications/Loupedeck.app/Contents/Resources/LoupedeckServiceTool.app --args restart`
+ 
+
