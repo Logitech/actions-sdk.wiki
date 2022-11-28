@@ -12,12 +12,12 @@ Plugins can be distributed via Loupedeck Marketplace to all other users. A plugi
 
 ## Packaging plugin to a .lplug4 file
 
-A .lplug4 file is essentially a zip file with a specific format and a yaml-configuration file.
+A .lplug4 file is essentially a zip file with a specific format and a yaml-configuration file. To create and to validate the package, we recommend using the Loupedeck Plugin Tool, available at (https://developer.loupedeck.com).
 
 **.lplug4 packaging information:**
 
 - Please check that the metadata file matches the claimed operating system support.
-- Loupedeck software includes a specific package installer that does all the needed work to install the plugin to the Loupedeck Plugin directory and run all needed installation methods. The input for Loupedeck Plugin Package Installer is a ZIP archive with a .lplug4 extension. To build it you can use your favorite archive tool, we prefer a free and open-source [7-Zip](https://www.7-zip.org/download.html).
+- Loupedeck software includes a specific package installer that does all the needed work to install the plugin to the Loupedeck Plugin directory and run all needed installation methods. The input for Loupedeck Plugin Package Installer is a ZIP archive with a .lplug4 extension. To build it, use the Loupedeck Plugin Tool. With the Plugin Tool you can both package and validate the plugin.
 - Recommended name for the .lplug4 package: pluginName_version.lplug4 example: SpotifyPremium_1_0.lplug4.
 ZIP archive must contain in the /metadata folder a LoupedeckPackage.yaml file with plugin manifest in YAML format.
 
