@@ -17,7 +17,7 @@ If the application plugin is updated and has a new version of the default profil
 
 
 # Creating Default profiles
-To create `DefaultProfileXX.lp4` files, create the regular profile in the UI and use the export feature to save it as a DefaultProfile file.
+To create `DefaultProfileXX.lp5` files, create the regular profile in the UI and use the export feature to save it as a DefaultProfile file.
 
 ## To export a profile: 
 
@@ -36,17 +36,17 @@ Note: It is not recommended to edit the zip profile folders manually, as persona
 Default application profiles are stored in the native plugin binaries as embedded resources with the following file names:
 
 In most cases, we recommend using the default profile that extends to all devices, which is:
-* `DefaultProfile20.lp4`
+* `DefaultProfile20.lp5`
 
 If customization is wanted per device, you can use the following names:
-* `DefaultProfile20.lp4` - for Loupedeck CT
-* `DefaultProfile30.lp4` - for Loupedeck Live
-* `DefaultProfile40.lp4` - for Razer Stream Controller
-* `DefaultProfile50.lp4` - for Loupedeck Live S
+* `DefaultProfile20.lp5` - for Loupedeck CT
+* `DefaultProfile30.lp5` - for Loupedeck Live
+* `DefaultProfile40.lp5` - for Razer Stream Controller
+* `DefaultProfile50.lp5` - for Loupedeck Live S
 
 To make different default profiles for Windows and Mac, use the `win` and `mac` postfixes after the profile name. Example:
-* `DefaultProfile20win.lp4` - for Loupedeck CT on Windows
-* `DefaultProfile20mac.lp4` - for Loupedeck CT on Mac
+* `DefaultProfile20win.lp5` - for Loupedeck CT on Windows
+* `DefaultProfile20mac.lp5` - for Loupedeck CT on Mac
 
 # Adding default profiles to plugin project:
 
