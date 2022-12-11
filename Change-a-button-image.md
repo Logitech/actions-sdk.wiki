@@ -2,7 +2,7 @@
 
 By default, when Loupedeck needs to draw a button image, it uses the display name of the command that is assigned to this button.
 
-However, the plugin can change this behavior so that any image can be used for that. To inform Loupedeck that a custom image should be used, `GetCommandImage` method of the `PluginDynamicCommand` class must be overwritten.
+However, the plugin can change this behavior so that any image can be used for that. To inform Loupedeck that a custom image should be used, `GetCommandImage` method of the `PluginDynamicCommand` class must be overridden.
 
 Moreover, if the plugin wants to change a button image at runtime (when the command state changes), the plugin can call `ActionImageChanged` method to inform Loupedeck about that.
 
