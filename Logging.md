@@ -1,7 +1,8 @@
 # Enable Logging
 
 To enable logging of Loupedeck software, follow these instructions.
-Note: enabling logging might slow down the the Loupedeck software considerably. Remember to turn off logging when you don't need it.
+
+Note: Enabling logging might slow down the the Loupedeck software considerably. Remember to turn off logging when you don't need it.
 
 ## Log file location
 
@@ -19,7 +20,7 @@ Enabling traces and logs are done by creating empty files with specific names, w
  - `enableverbose` - adds verbose output to traces; multiplies number of traces; not recommended for development environment.
  - `enabletraces` - enables traces.
 
-Note: filename should not include file extension, e.g. enabletraces.txt will not work.
+Note: Filename should not include file extension, e.g. enabletraces.txt will not work.
 
 
 ## Enabling logs with Loupedeck Troubleshooter
