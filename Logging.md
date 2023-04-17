@@ -82,7 +82,7 @@ For an existing plugin, you can take the plugin logging into use as follows:
     public DemoPlugin() => PluginLog.Init(this.Log);
     ```
 
-After this, you can log messages to in your plugin code:
+After this, you can log messages in your plugin code:
 
 ```csharp
 PluginLog.Info("Counter was reset");
