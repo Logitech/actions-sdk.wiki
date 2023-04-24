@@ -1,17 +1,19 @@
-# Enable Logging
+# Logging
+
+## Enable Logging
 
 To enable logging of Loupedeck software, follow these instructions.
 
 Note: Enabling logging might slow down the Loupedeck software considerably. Remember to turn off logging when you don't need it.
 
-## Log file location
+### Log file location
 
 Log files are located in the "Logs" subdirectory of the Loupedeck data directory:
 
 On Windows it is `%LocalAppData%\Loupedeck\Logs` or `C:\Users\<user_name>\AppData\Local\Loupedeck\Logs`
 On macOS, it is `~/.local/share/Loupedeck/Logs`
 
-## Enabling traces and logs manually
+### Enabling traces and logs manually
 
 Enabling traces and logs are done by creating empty files with specific names, without the file extension in the Loupedeck data directory (same place where the LoupedeckSettings.ini file is located at):
 
@@ -21,7 +23,7 @@ Enabling traces and logs are done by creating empty files with specific names, w
 
 Note: Filename should not include a file extension. For example, enabletraces.txt will not work.
 
-## Enabling logs with Loupedeck Troubleshooter
+### Enabling logs with Loupedeck Troubleshooter
 
 Note: This feature is available only on Windows.
 
@@ -31,23 +33,23 @@ After that, click the "Start logs collection" button.
 
 To stop logging, click the "Stop logs collection" button.
 
-# Plugin Logging
+## Plugin Logging
 
 _New in version 5.6._
 
-Loupedeck provides logging possibilities also for plugins. The log messages from a plugin are written both to the Loupedeck application log file and to a plugin-specific log file. The plugin log file is located in the "Logs\plugin_logs" subdirectory of the Loupedeck data directory.
+Loupedeck provides logging possibilities also for plugins. The log messages from a plugin are written both to the Loupedeck application log file (when enabled) and to a plugin-specific log file. The plugin logging is always enabled, even if the Loupedeck application logging is disabled. The plugin log file is located in the "Logs\plugin_logs" subdirectory of the Loupedeck data directory.
 
 Note: Because the plugin logging is supported only by Loupedeck version 5.6 and newer, you must add the following line to the plugin settings in the LoupedeckPackage.yaml file of your plugin:
 
-```
+```yaml
 minimumLoupedeckVersion: 5.6
 ```
 
-## Setting up logging for new plugins
+### Setting up logging for new plugins
 
-For a new plugin, the easiest way to take the plugin logging into use is to generate the plugin project with the Loupedeck Plugin Tool (see [Creating the project files for the plugin](https://github.com/Loupedeck/PluginSdk/wiki/Creating-the-project-files-for-the-plugin)). The Plugin Tool version must be 5.6 or newer. The generated skeleton project contains the enabler code for plugin logging, as well as examples of how to log messages from the plugin code.
+For a new plugin, the easiest way to take the plugin logging into use is to generate the plugin project with the Loupedeck Plugin Tool (see [Creating the project files for the plugin](https://github.com/Loupedeck/PluginSdk/wiki/Creating-the-project-files-for-the-plugin)). The Plugin Tool version must be 5.6 or newer. The generated skeleton project contains the enabler code for plugin logging and an example of how to log messages from the plugin code.
 
-## Setting up logging for existing plugins
+### Setting up logging for existing plugins
 
 The Loupedeck demo plugin contains an example of plugin logging: [DemoPlugin/Step06](https://github.com/Loupedeck/PluginSdk/tree/master/DemoPlugin/Step06).
 
