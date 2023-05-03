@@ -1,3 +1,8 @@
+# The new home for Loupedeck developer documentation can be found from here: 
+https://loupedeck.github.io/
+
+
+
 # Getting started
 
 The Loupedeck hardware devices are extensions to the keyboard, mouse, graphic tablet, and pen, and along with Loupedeck’s software application, provide the user more control of target software, either via API integrations or shortcut profiles.
