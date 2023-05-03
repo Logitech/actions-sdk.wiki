@@ -1,4 +1,4 @@
-## The new home for Loupedeck developer documentation can be found from here: 
+The new home for Loupedeck developer documentation can be found from here: 
 https://loupedeck.github.io/
 
 
